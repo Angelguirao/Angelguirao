@@ -8,6 +8,10 @@ Hi — I build software and evaluate AI systems. Backend engineer working on pro
 - [**Labelbox**](https://labelbox.com/) (freelance) — AI evaluation.
 - Earlier: startup founder (litigation finance marketplace) and venture analyst.
 
+## Projects
+
+- **Personal Infrastructure:** A local-first system for organizing and protecting my personal data across devices.
+
 ## Open source
 
 - [`concurrently` `#644`](https://github.com/open-cli-tools/concurrently/pull/644) — added `--show` to whitelist which concurrent processes print while the rest still run (merged).

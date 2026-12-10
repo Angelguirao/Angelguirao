@@ -10,8 +10,8 @@ Hi — I build software and evaluate AI systems. Backend engineer working on pro
 
 ## Projects
 
-- **Remainder:** Personal infrastructure for the long digital age — own the records and machines across a Pi and workstation, keep provenance and backups honest, treat agents as guests.
-- **Software Factory:** My own agentic delivery system — a control plane that owns plan/execute/validate, harnessed coding workers, and gates that keep merges verified.
+- **Remainder:** Self-hosted infrastructure for a life-scale archive (Bell/Memex lineage), with AI built in and the original data still mine.
+- **Scholé:** Agentic software factory that automates busywork so thinking stays free — control plane, harnessed workers, gates.
 
 ## Open source
 

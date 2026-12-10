@@ -11,6 +11,7 @@ Hi — I build software and evaluate AI systems. Backend engineer working on pro
 ## Projects
 
 - **Personal Infrastructure:** A local-first system for organizing and protecting my personal data across devices.
+- **Software Factory:** Private craft notes for agentic shipping loops (harness / control plane / gates) — public reading path in [Here Be Dragons · Software factories](https://herebedragons.page/Curricula/Software+factories).
 
 ## Open source
 

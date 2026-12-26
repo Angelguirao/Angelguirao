@@ -10,7 +10,7 @@ Hi — I build software and evaluate AI systems. Backend engineer working on pro
 
 ## Projects
 
-- [**Parsimony**](https://github.com/Angelguirao/parsimony): a research plan on which AI-engineering parts let a cheap open-weight model reach frontier coding scores at a fraction of the cost, measured on Terminal-Bench 4.1 against the public leaderboard.
+- [**Parsimony**](https://github.com/Angelguirao/parsimony): an open research project on which AI-engineering parts let a cheap open-weight model reach frontier coding scores at a fraction of the cost, measured on Terminal-Bench 4.1 against the public leaderboard. The preregistered plan is published; experiments are starting.
 
 ## Open source
 

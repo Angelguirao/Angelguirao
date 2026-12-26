@@ -10,8 +10,7 @@ Hi — I build software and evaluate AI systems. Backend engineer working on pro
 
 ## Projects
 
-- **Remainder:** Self-hosted infrastructure for a life-scale archive (Bell/Memex lineage), with AI built in and the original data still mine.
-- **Scholé:** Agentic software factory that automates busywork so thinking stays free — control plane, harnessed workers, gates.
+- [**Scholé**](https://github.com/Angelguirao/schole): a research plan on which AI-engineering parts let a cheap open-weight model reach frontier coding scores at a fraction of the cost, measured on Terminal-Bench 4.1 against the public leaderboard.
 
 ## Open source
 
